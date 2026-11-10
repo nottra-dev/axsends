@@ -39,7 +39,7 @@ export default function MonitoringPage() {
               return (
                 <li key={p.id} className='flex items-center gap-3 rounded-xl border border-white/5 px-4 py-3'>
                   <span className='grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-lg bg-white/5 text-2xl'>
-                    {p.image && p.image.indexOf('http') === 0 ? (
+                    {p.image && (p.image.indexOf('http') === 0 || p.image.startsWith('/')) ? (
                       <img src={p.image} alt={p.name} className='h-full w-full object-cover' />
                     ) : (
                       <span>{p.image || '📦'}</span>

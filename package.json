@@ -4,6 +4,14 @@
   "description": "axsends — Piattaforma di automazione dropshipping costruita da Nottra",
   "author": "Nottra",
   "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nottra-dev/axsends.git"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

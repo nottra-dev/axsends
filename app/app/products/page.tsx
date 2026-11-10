@@ -52,7 +52,7 @@ export default function ProductsPage() {
             <p className='text-sm text-white/50'>
               Trova prodotti reali nel Radar o nella Ricerca e importali. I prodotti salvati appariranno qui (richiede Supabase).
             </p>
-            <Link href='/radar' className='inline-flex items-center gap-2 rounded-xl bg-brand px-4 py-2.5 text-sm font-medium text-white transition hover:bg-brand-dark'>
+            <Link href='/app/radar' className='inline-flex items-center gap-2 rounded-xl bg-brand px-4 py-2.5 text-sm font-medium text-white transition hover:bg-brand-dark'>
               <Rocket size={16} /> Vai al Radar
             </Link>
           </div>
@@ -64,7 +64,7 @@ export default function ProductsPage() {
             return (
               <div key={p.id} className='glass glass-hover overflow-hidden p-4'>
                 <div className='mb-3 grid h-32 place-items-center overflow-hidden rounded-xl bg-gradient-to-br from-brand/20 to-transparent text-5xl'>
-                  {p.image && p.image.indexOf('http') === 0 ? (
+                  {p.image && (p.image.indexOf('http') === 0 || p.image.startsWith('/')) ? (
                     <img src={p.image} alt={p.name} className='h-full w-full object-cover' />
                   ) : (
                     <span>{p.image || '📦'}</span>

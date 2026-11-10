@@ -49,6 +49,7 @@ export default function AffiliatePage() {
   const [gen, setGen] = useState<any>(null)
   const [genLoading, setGenLoading] = useState(false)
   const [genFor, setGenFor] = useState<string | null>(null)
+  const [genError, setGenError] = useState<string | null>(null)
 
   const [amazonTag, setAmazonTag] = useState('')
   const [rawAmazon, setRawAmazon] = useState('')
@@ -119,15 +120,21 @@ export default function AffiliatePage() {
     setGenLoading(true)
     setGenFor(l.id)
     setGen(null)
+    setGenError(null)
     try {
       const res = await fetch('/api/affiliate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ product: l.product, link: l.url, network: l.network }),
       })
-      setGen(await res.json())
+      const data = await res.json().catch(() => null)
+      if (!res.ok) {
+        setGenError((data && data.error) || 'Generazione non riuscita.')
+        return
+      }
+      setGen(data)
     } catch (err) {
-      // errore generazione
+      setGenError('Errore di rete durante la generazione.')
     } finally {
       setGenLoading(false)
     }
@@ -274,6 +281,8 @@ export default function AffiliatePage() {
                       <div className='flex items-center gap-2 text-sm text-white/50'>
                         <Loader2 size={14} className='animate-spin' /> Genero i contenuti...
                       </div>
+                    ) : genError ? (
+                      <p className='text-xs text-amber-400'>{genError}</p>
                     ) : gen ? (
                       <div className='space-y-3 text-sm'>
                         <div>

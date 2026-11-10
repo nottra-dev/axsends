@@ -4,13 +4,13 @@ import Link from 'next/link'
 import { Wallet, Radar, DollarSign, Store, BookOpen, Clapperboard, Globe, Shirt } from 'lucide-react'
 
 const MODES = [
-  { href: '/radar', icon: Radar, title: 'Dropshipping', desc: 'Trova prodotti vincenti e vendili col tuo margine.', tag: 'Attivo' },
-  { href: '/affiliate', icon: DollarSign, title: 'Affiliate + 17 metodi', desc: 'Link Amazon automatici e 17 modi per guadagnare.', tag: 'Attivo' },
-  { href: '/store', icon: Store, title: 'Negozio AI', desc: 'Landing che vende + raccolta ordini. Vendita diretta.', tag: 'Nuovo' },
-  { href: '/digital', icon: BookOpen, title: 'Prodotti digitali', desc: 'Crea e vendi ebook reali. Margine quasi 100%.', tag: 'Nuovo' },
-  { href: '/ugc', icon: Clapperboard, title: 'UGC Studio', desc: 'Vendi video ai brand: 50-150 EUR a video.', tag: 'Nuovo' },
-  { href: '/website', icon: Globe, title: 'Web Studio', desc: 'L AI crea siti premium da vendere ai locali (200-500 EUR).', tag: 'Nuovo' },
-  { href: '/pod', icon: Shirt, title: 'Print on Demand', desc: 'Design AI su Redbubble/Etsy. Zero magazzino.', tag: 'Nuovo' },
+  { href: '/app/radar', icon: Radar, title: 'Dropshipping', desc: 'Trova prodotti vincenti e vendili col tuo margine.', tag: 'Prodotti reali' },
+  { href: '/app/affiliate', icon: DollarSign, title: 'Affiliate + 17 metodi', desc: 'Link Amazon automatici e 17 modi per guadagnare.', tag: 'Monetizzazione' },
+  { href: '/app/store', icon: Store, title: 'Negozio AI', desc: 'Landing che vende + raccolta ordini. Vendita diretta.', tag: 'Landing' },
+  { href: '/app/digital', icon: BookOpen, title: 'Prodotti digitali', desc: 'Crea e vendi ebook reali. Margine quasi 100%.', tag: 'Ebook AI' },
+  { href: '/app/ugc', icon: Clapperboard, title: 'UGC Studio', desc: 'Vendi video ai brand: 50-150 EUR a video.', tag: 'Video' },
+  { href: '/app/website', icon: Globe, title: 'Web Studio', desc: 'L\u2019AI crea siti premium da vendere ai locali (200-500 EUR).', tag: 'Siti web' },
+  { href: '/app/pod', icon: Shirt, title: 'Print on Demand', desc: 'Concept e slogan AI su Redbubble/Etsy. Zero magazzino.', tag: 'Concept AI' },
 ]
 
 export default function MoneyPage() {
@@ -37,7 +37,7 @@ export default function MoneyPage() {
                 <div className='grid h-10 w-10 place-items-center rounded-xl bg-brand/15 text-brand'>
                   <Icon size={20} />
                 </div>
-                <span className='rounded-full bg-emerald-500/15 px-2 py-0.5 text-[11px] text-emerald-400'>{m.tag}</span>
+                <span className='rounded-full bg-white/5 px-2 py-0.5 text-[11px] text-white/50'>{m.tag}</span>
               </div>
               <div className='text-sm font-medium'>{m.title}</div>
               <p className='text-xs text-white/50'>{m.desc}</p>

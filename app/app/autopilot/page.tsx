@@ -69,7 +69,7 @@ export default function AutopilotPage() {
     if (!data || !data.best || !data.best.ad) return
     const best = data.best
     try {
-      await fetch('/api/ad-queue', {
+      const res = await fetch('/api/ad-queue', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -77,12 +77,15 @@ export default function AutopilotPage() {
           platform: 'tiktok',
           title: best.ad.hook,
           caption: best.ad.caption,
-          hashtags: best.ad.hashtags,
+          hashtags: lines(best.ad.hashtags).join(' '),
         }),
       })
-      setQueued(true)
+      const j = await res.json().catch(() => null)
+      setQueued(Boolean(j && j.ok))
+      if (!j || !j.ok) setErr((j && (j.note || j.error)) || 'Salvataggio in coda non riuscito.')
     } catch (e) {
       setQueued(false)
+      setErr('Errore di rete durante il salvataggio in coda.')
     }
   }
 
@@ -162,7 +165,7 @@ export default function AutopilotPage() {
               {(data.products || []).map((p: any) => (
                 <div key={p.id} className='glass overflow-hidden p-2'>
                   <div className='mb-2 grid h-24 place-items-center overflow-hidden rounded-lg bg-white/5'>
-                    {p.image && String(p.image).indexOf('http') === 0 ? (
+                    {p.image && (String(p.image).indexOf('http') === 0 || String(p.image).startsWith('/')) ? (
                       <img src={p.image} alt={txt(p.name)} className='h-full w-full object-cover' />
                     ) : (
                       <span className='text-3xl'>\ud83d\udce6</span>

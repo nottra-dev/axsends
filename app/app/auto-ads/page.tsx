@@ -112,7 +112,7 @@ export default function AutoAdsPage() {
         {ads.map((a) => (
           <div key={a.product.id} className='glass space-y-4 p-5'>
             <div className='flex items-center gap-3'>
-              {a.product.image && a.product.image.indexOf('http') === 0 ? (
+              {a.product.image && (a.product.image.indexOf('http') === 0 || a.product.image.startsWith('/')) ? (
                 <img src={a.product.image} alt={txt(a.product.name)} className='h-14 w-14 rounded-xl object-cover' />
               ) : (
                 <div className='grid h-14 w-14 place-items-center rounded-xl bg-white/5 text-xl'>\ud83d\udce6</div>

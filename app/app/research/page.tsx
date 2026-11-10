@@ -50,31 +50,41 @@ export default function ResearchPage() {
   }, [])
 
   async function importProduct(p: Product) {
-    setImported((s) => Object.assign({}, s, { [p.id]: true }))
+    setNote('')
     try {
-      await fetch('/api/import', {
+      const res = await fetch('/api/import', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           items: [
             {
-              id: p.id,
+              externalId: p.id,
               name: p.name,
-              sellPrice: p.cost,
+              cost: p.cost,
               image: p.image,
-              supplier: source === 'cj' ? 'CJ Dropshipping' : 'Demo',
-              inventory: 100,
+              supplier: 'CJ Dropshipping',
             },
           ],
         }),
       })
+      const data = await res.json().catch(() => null)
+      if (!res.ok) {
+        setNote((data && data.error) || 'Import non riuscito, riprova.')
+        return
+      }
+      if (data && data.source === 'preview') {
+        setNote('Supabase non configurato: anteprima import, nessun prodotto salvato.')
+        return
+      }
+      setImported((s) => Object.assign({}, s, { [p.id]: true }))
+      setNote('Prodotto importato nel catalogo: ' + p.name + '.')
     } catch (err) {
-      // ignora errori di import
+      setNote("Errore di rete durante l'import.")
     }
   }
 
   function genAd(p: Product) {
-    router.push('/ads?product=' + encodeURIComponent(p.name))
+    router.push('/app/ads?product=' + encodeURIComponent(p.name))
   }
 
   return (

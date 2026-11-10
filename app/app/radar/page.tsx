@@ -45,7 +45,7 @@ export default function RadarPage() {
   }, [])
 
   function genAd(p: Product) {
-    router.push('/ads?product=' + encodeURIComponent(p.name))
+    router.push('/app/ads?product=' + encodeURIComponent(p.name))
   }
 
   return (
