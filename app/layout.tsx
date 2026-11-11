@@ -4,11 +4,34 @@ import Sidebar from '@/components/Sidebar'
 import ErrorBoundary from '@/components/ErrorBoundary'
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://axsends.vercel.app'),
   title: 'axsends — Dropshipping Automation | Costruito da Nottra',
   description: 'Piattaforma avanzata di automazione dropshipping, AI copy, video ads e web studio costruita da Nottra.',
   authors: [{ name: 'Nottra' }],
   creator: 'Nottra',
   publisher: 'Nottra',
+  openGraph: {
+    type: 'website',
+    locale: 'it_IT',
+    url: '/',
+    siteName: 'axsends',
+    title: 'axsends — Dropshipping Automation',
+    description: 'Prodotti reali, AI, ads, landing e automazioni in un’unica piattaforma self-hosted.',
+    images: [
+      {
+        url: '/launch/kit/screens/01-landing.png',
+        width: 1920,
+        height: 1080,
+        alt: 'axsends — dashboard e landing',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'axsends — Dropshipping Automation',
+    description: 'Prodotti reali, AI, ads, landing e automazioni in un’unica piattaforma self-hosted.',
+    images: ['/launch/kit/screens/01-landing.png'],
+  },
 }
 
 export default function RootLayout({
