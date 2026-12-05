@@ -126,7 +126,7 @@ export default function Sidebar() {
             A
           </div>
           <div>
-            <div className='text-sm font-bold leading-tight text-white'>axsends</div>
+            <div className='text-sm font-bold leading-tight text-white'>AXSends</div>
             <div className='text-[10px] font-medium text-brand'>Costruito da Nottra</div>
           </div>
         </Link>
@@ -148,7 +148,7 @@ export default function Sidebar() {
                 A
               </div>
               <div>
-                <div className='text-sm font-bold leading-tight text-white'>axsends</div>
+                <div className='text-sm font-bold leading-tight text-white'>AXSends</div>
                 <div className='text-[10px] font-medium text-brand'>Costruito da Nottra</div>
               </div>
             </div>
@@ -191,7 +191,7 @@ export default function Sidebar() {
                 <span>Creatore &amp; Sviluppatore</span>
               </div>
               <div className='text-xs font-semibold text-white mt-0.5'>Nottra</div>
-              <div className='text-[10px] text-white/50'>Architettura axsends v1.0</div>
+              <div className='text-[10px] text-white/50'>Architettura AXSends v1.0</div>
             </div>
 
             {configured ? (
@@ -238,7 +238,7 @@ export default function Sidebar() {
           <Link href='/app' className='flex items-center gap-3'>
             <div className='grid h-10 w-10 place-items-center rounded-xl bg-brand text-lg font-bold text-white shadow-glass'>A</div>
             <div className='min-w-0 flex-1'>
-              <div className='text-lg font-semibold leading-tight tracking-tight text-white'>axsends</div>
+              <div className='text-lg font-semibold leading-tight tracking-tight text-white'>AXSends</div>
               <div className='text-[10px] font-medium text-brand truncate'>Costruito da Nottra</div>
             </div>
           </Link>
@@ -275,7 +275,7 @@ export default function Sidebar() {
               <span>Creatore &amp; Sviluppatore</span>
             </div>
             <div className='text-xs font-semibold text-white mt-0.5'>Nottra</div>
-            <div className='text-[10px] text-white/50'>Architettura axsends v1.0</div>
+            <div className='text-[10px] text-white/50'>Architettura AXSends v1.0</div>
           </div>
 
           {configured ? (
