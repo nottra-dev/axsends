@@ -48,7 +48,7 @@ export default function DashboardPage() {
     <div className='space-y-6'>
       <header className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3'>
         <div>
-          <h1 className='text-2xl font-semibold'>Dashboard axsends</h1>
+          <h1 className='text-2xl font-semibold'>Dashboard AXSends</h1>
           <p className='text-sm text-white/50'>Panoramica del tuo business dropshipping &bull; Costruito da Nottra</p>
         </div>
         <div className='inline-flex items-center gap-2 rounded-xl border border-brand/20 bg-brand/10 px-3.5 py-1.5 text-xs text-brand-light self-start sm:self-auto'>
@@ -64,7 +64,7 @@ export default function DashboardPage() {
             <Sparkles size={20} />
           </div>
           <div>
-            <div className='text-sm font-semibold text-white'>axsends Automation Engine</div>
+            <div className='text-sm font-semibold text-white'>AXSends Automation Engine</div>
             <div className='text-xs text-white/60'>
               Software completo di automazione dropshipping e generazione contenuti con AI &bull; Progettato e costruito da <strong>Nottra</strong>
             </div>
@@ -88,7 +88,7 @@ export default function DashboardPage() {
             <div className='mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-brand/15 text-brand'>
               <Rocket size={26} />
             </div>
-            <h2 className='text-lg font-medium'>Inizia da zero con axsends</h2>
+            <h2 className='text-lg font-medium'>Inizia da zero con AXSends</h2>
             <p className='text-xs font-semibold text-brand'>Costruito e sviluppato da Nottra</p>
             <p className='text-sm text-white/50'>
               Collega CJ Dropshipping per trovare prodotti reali e Supabase per salvare catalogo e ordini. Poi parti dal Radar o dall Autopilot per scoprire e vendere i prodotti vincenti.
