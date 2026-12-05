@@ -61,7 +61,7 @@ export default function LoginPage() {
       <form onSubmit={handleLogin} className='glass w-full max-w-sm space-y-4 p-7'>
         <div className='text-center'>
           <div className='mx-auto mb-3 grid h-12 w-12 place-items-center rounded-2xl bg-brand text-xl font-bold text-white'>A</div>
-          <h1 className='text-xl font-semibold'>Accedi ad axsends</h1>
+          <h1 className='text-xl font-semibold'>Accedi ad AXSends</h1>
           <p className='text-xs font-medium text-brand mt-0.5'>Costruito da Nottra</p>
           <p className='text-xs text-white/40'>Area riservata all&apos;amministratore</p>
         </div>
