@@ -15,7 +15,6 @@ import {
   LineChart,
   ListChecks,
   Mail,
-  MessageCircle,
   Megaphone,
   Package,
   Radar,
@@ -144,12 +143,10 @@ const STATS = [
   { value: 'MIT', label: 'licenza, uso libero' },
 ]
 
-const CONTACT_EMAIL = 'admin@nottra.is-a.dev'
-const CONTACT_HREF = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Collaborazione istituzionale — axsends')}`
-const WHATSAPP_DISPLAY = '+39 331 205 3485'
-const WHATSAPP_HREF =
-  'https://wa.me/393312053485?text=' +
-  encodeURIComponent('Ciao Nottra, vorrei parlare di una collaborazione con axsends.')
+const CONTACT_HREF = 'https://nottra.is-a.dev/#contact'
+
+
+
 
 export default function HomePage() {
   return (
@@ -163,7 +160,7 @@ export default function HomePage() {
           <span className='block text-brand'>dropshipping con AI vera</span>
         </h1>
         <p className='mt-4 max-w-2xl text-sm leading-relaxed text-white/60 sm:text-base'>
-          axsends trova prodotti su CJ Dropshipping, li valuta, scrive copy e video ads, genera landing
+          AXSends trova prodotti su CJ Dropshipping, li valuta, scrive copy e video ads, genera landing
           page complete, le pubblica sui social e tiene ordini e margini sotto controllo. Self-hosted,
           con le tue chiavi, senza abbonamenti.
         </p>
@@ -337,24 +334,11 @@ export default function HomePage() {
                 <CheckCircle2 size={14} className='mt-0.5 shrink-0 text-emerald-400' /> Documentazione e passaggio di consegne
               </li>
             </ul>
-            <div className='mt-5 space-y-3'>
-              <p className='text-xs text-white/40'>
-                Preferisci l’email?{' '}
-                <a href={CONTACT_HREF} className='inline-flex items-center gap-1 text-brand underline-offset-2 hover:underline'>
-                  <Mail size={12} /> {CONTACT_EMAIL}
-                </a>
-              </p>
-              <p className='text-xs text-white/40'>
-                WhatsApp Business:{' '}
-                <a
-                  href={WHATSAPP_HREF}
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='inline-flex items-center gap-1 text-emerald-300 underline-offset-2 hover:underline'
-                >
-                  <MessageCircle size={12} /> {WHATSAPP_DISPLAY}
-                </a>
-              </p>
+            <div className='mt-5'>
+              <a href={CONTACT_HREF} className='inline-flex items-center gap-2 rounded-xl bg-brand px-4 py-2.5 text-xs font-medium text-white transition hover:bg-brand-dark'>
+                <Mail size={14} /> Apri il modulo contatti
+              </a>
+            </div>
               <a
                 href='/en'
                 className='inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-4 py-2.5 text-xs font-medium text-white/80 transition hover:bg-white/5'
