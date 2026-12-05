@@ -53,7 +53,7 @@ export default function RadarPage() {
       <header className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3'>
         <div>
           <h1 className='flex items-center gap-2 text-2xl font-semibold'>
-            <Radar className='text-brand' size={22} /> Radar prodotti vincenti axsends
+            <Radar className='text-brand' size={22} /> Radar prodotti vincenti AXSends
           </h1>
           <p className='text-sm text-white/50'>Scansione automatica multi-nicchia, ordinata per potenziale &bull; Costruito da Nottra</p>
         </div>

@@ -207,7 +207,7 @@ async function openrouterOnce(model: string, key: string, system: string, prompt
       Authorization: 'Bearer ' + key,
       'Content-Type': 'application/json',
       'HTTP-Referer': 'https://axsends.app',
-      'X-Title': 'axsends',
+      'X-Title': 'AXSends',
     },
     body: JSON.stringify(body),
     signal: AbortSignal.timeout(ATTEMPT_TIMEOUT_MS),

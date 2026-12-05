@@ -94,7 +94,7 @@ export default function AutomationPage() {
       <header className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3'>
         <div>
           <h1 className='flex items-center gap-2 text-2xl font-semibold'>
-            <Zap className='text-brand' size={22} /> Catalogo automazioni axsends
+            <Zap className='text-brand' size={22} /> Catalogo automazioni AXSends
           </h1>
           <p className='text-sm text-white/50'>
             {activeCount} di {AUTOMATIONS.length} preferenze attive{saved ? ' - salvato' : ''} &bull; Catalogo operativo

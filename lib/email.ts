@@ -12,7 +12,7 @@ export function contactNotifyFrom(): string {
 }
 
 export function contactNotifyFromName(): string {
-  return (process.env.CONTACT_NOTIFY_FROM_NAME || 'axsends').trim()
+  return (process.env.CONTACT_NOTIFY_FROM_NAME || 'AXSends').trim()
 }
 
 export function emailNotificationsConfigured(): boolean {
@@ -41,7 +41,7 @@ function buildMessage(data: ContactNotification): { subject: string; text: strin
   const subject = 'Nuova richiesta di contatto — ' + singleLine(data.name)
 
   const text = [
-    'Nuova richiesta di contatto — axsends',
+    'Nuova richiesta di contatto — AXSends',
     '',
     'Nome: ' + data.name,
     'Email: ' + data.email,

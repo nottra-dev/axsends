@@ -52,7 +52,7 @@ export default function PricingPage() {
       <header className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3'>
         <div>
           <h1 className='flex items-center gap-2 text-2xl font-semibold'>
-            <Tag className='text-brand' size={22} /> Regole di prezzo automatiche axsends
+            <Tag className='text-brand' size={22} /> Regole di prezzo automatiche AXSends
           </h1>
           <p className='text-sm text-white/50'>Margine calibrato &bull; Costruito da Nottra</p>
         </div>

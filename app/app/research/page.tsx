@@ -109,7 +109,7 @@ export default function ResearchPage() {
       <header className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3'>
         <div>
           <h1 className='flex items-center gap-2 text-2xl font-semibold'>
-            <Rocket className='text-brand' size={22} /> Ricerca prodotti vincenti axsends
+            <Rocket className='text-brand' size={22} /> Ricerca prodotti vincenti AXSends
           </h1>
           <p className='text-sm text-white/50'>Trova prodotti di qualità con punteggio 0-100 &bull; Costruito da Nottra</p>
         </div>

@@ -97,7 +97,7 @@ export default function StorePage() {
       <header className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3'>
         <div>
           <h1 className='flex items-center gap-2 text-2xl font-semibold'>
-            <Store className='text-brand' size={22} /> Negozio AI axsends
+            <Store className='text-brand' size={22} /> Negozio AI AXSends
           </h1>
           <p className='text-sm text-white/50'>Genera una landing page che converte &bull; Costruito da Nottra</p>
         </div>

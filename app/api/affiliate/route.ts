@@ -3,7 +3,7 @@ import { generateJson, aiConfigured, aiProvider } from '@/lib/ai'
 import { validateBody, affiliateBodySchema } from '@/lib/validations'
 import { rateLimitConfigs } from '@/lib/rateLimit'
 
-// Contenuti promozionali per affiliate marketing — axsends
+// Contenuti promozionali per affiliate marketing — AXSends
 // Costruito da Nottra
 
 export const dynamic = 'force-dynamic'

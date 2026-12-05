@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { createServerClient, type CookieOptions } from '@supabase/ssr'
 
-// Middleware di protezione rotte per axsends
+// Middleware di protezione rotte per AXSends
 // Costruito da Nottra
 
 type CookieToSet = { name: string; value: string; options?: CookieOptions }

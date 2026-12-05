@@ -127,7 +127,7 @@ export default function AutopilotPage() {
             <Wand2 size={22} />
           </div>
           <div>
-            <h1 className='text-2xl font-semibold'>Autopilot axsends</h1>
+            <h1 className='text-2xl font-semibold'>Autopilot AXSends</h1>
             <p className='text-sm text-white/50'>Un clic: trova prodotti reali, li salva, genera il pacchetto ad completo (sottotitoli inclusi) e la landing page &bull; Costruito da Nottra</p>
           </div>
         </div>

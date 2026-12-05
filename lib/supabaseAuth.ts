@@ -2,7 +2,7 @@ import { createServerClient, type CookieOptions } from '@supabase/ssr'
 import { cookies } from 'next/headers'
 import { type NextRequest, NextResponse } from 'next/server'
 
-// Gestione autenticazione e sessioni Supabase per axsends
+// Gestione autenticazione e sessioni Supabase per AXSends
 // Costruito da Nottra
 
 export async function createSupabaseServerClient() {

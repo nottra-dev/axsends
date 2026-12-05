@@ -445,7 +445,7 @@ export async function GET(req: NextRequest) {
   const missingEnv = missingEnvRaw.filter((v, i) => missingEnvRaw.indexOf(v) === i)
 
   const report: HealthReport = {
-    app: 'axsends',
+    app: 'AXSends',
     developer: 'Nottra',
     generatedAt: new Date().toISOString(),
     aiOk,

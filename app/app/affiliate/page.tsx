@@ -148,7 +148,7 @@ export default function AffiliatePage() {
       <header className='flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3'>
         <div>
           <h1 className='flex items-center gap-2 text-2xl font-semibold'>
-            <DollarSign className='text-brand' size={22} /> Affiliate &amp; Guadagni axsends
+            <DollarSign className='text-brand' size={22} /> Affiliate &amp; Guadagni AXSends
           </h1>
           <p className='text-sm text-white/50'>Genera link affiliati automaticamente e monetizza &bull; Costruito da Nottra</p>
         </div>

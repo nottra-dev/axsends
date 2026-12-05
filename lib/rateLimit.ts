@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 
 // In-memory store per rate limiting (sostituire con Redis in produzione)
-// Modulo di sicurezza di axsends — Costruito da Nottra
+// Modulo di sicurezza di AXSends — Costruito da Nottra
 const store = new Map<string, { count: number; resetAt: number }>()
 
 // Pulizia periodica del store elimina le finestre scadute

@@ -5,7 +5,7 @@ import { generateText, generateJson, aiConfigured, aiProvider } from '@/lib/ai'
 import { supabaseAdmin, isSupabaseAdminConfigured } from '@/lib/supabaseAdmin'
 import { adSystemPrompt, adPrompt, adStrictSuffix, buildAdScript } from '@/lib/adkit'
 
-// Motore Autopilot di axsends — Costruito da Nottra
+// Motore Autopilot di AXSends — Costruito da Nottra
 // Un solo clic: cerca prodotti reali su CJ, li analizza, li salva, scrive il
 // pacchetto ad completo (script, sottotitoli, hashtag, descrizione), lo mette
 // in coda e genera la landing page. Nessun contenuto finto: se l AI o CJ non
@@ -38,7 +38,7 @@ async function buildWebsite(name: string, category: string, price: number, image
     'Colore brand principale: #7c5cff. ' +
     'Includi in ordine: header sticky con CTA, hero con immagine prodotto e bottone Acquista ora, barra vantaggi (spedizione, garanzia, pagamento sicuro), ' +
     'sezione benefici/caratteristiche a griglia, sezione come funziona in 3 step, galleria immagini, recensioni clienti con stelle e foto, ' +
-    'offerta a tempo con contatore animato e urgenza, tabella o box prezzo con sconto e CTA, FAQ a fisarmonica, garanzia e resi, footer completo con attribuzione a axsends (Costruito da Nottra). ' +
+    'offerta a tempo con contatore animato e urgenza, tabella o box prezzo con sconto e CTA, FAQ a fisarmonica, garanzia e resi, footer completo con attribuzione a AXSends (Costruito da Nottra). ' +
     'Testi realistici e persuasivi orientati alla vendita. Deve sembrare il sito di un vero brand, non un template.'
   const raw = await generateText(system, prompt, 6000, { budgetMs: 90_000 })
   if (!raw) return null

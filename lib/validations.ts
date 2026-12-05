@@ -1,6 +1,6 @@
 import { z } from 'zod'
 
-// Schemi di validazione per le API routes di axsends.
+// Schemi di validazione per le API routes di AXSends.
 // Costruito da Nottra.
 // Un input non valido viene respinto con 400 prima di toccare il database.
 

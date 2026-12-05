@@ -1,5 +1,5 @@
 -- =============================================================
--- axsends - Schema database Supabase
+-- AXSends - Schema database Supabase
 -- Costruito da Nottra
 -- Come usarlo:
 -- 1. Vai su supabase.com e apri il tuo progetto
