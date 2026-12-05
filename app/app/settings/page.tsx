@@ -371,7 +371,7 @@ export default function DiagnosticsPage() {
           </div>
           <div>
             <div className='text-sm font-semibold text-white'>Software sviluppato e ideato da Nottra</div>
-            <div className='text-xs font-medium text-brand'>axsends &bull; Fullstack Dropshipping &amp; AI Automation</div>
+            <div className='text-xs font-medium text-brand'>AXSends &bull; Fullstack Dropshipping &amp; AI Automation</div>
           </div>
         </div>
         <p className='text-xs leading-relaxed text-white/70'>
@@ -380,7 +380,7 @@ export default function DiagnosticsPage() {
         </p>
         <div className='flex flex-wrap items-center gap-x-6 gap-y-1 border-t border-white/10 pt-2 text-xs text-white/50'>
           <span>Architetto &amp; Autore: <strong className='text-white'>Nottra</strong></span>
-          <span>Piattaforma: <strong className='text-white'>axsends v1.0</strong></span>
+          <span>Piattaforma: <strong className='text-white'>AXSends v1.0</strong></span>
           <span>Licenza: <strong className='text-emerald-400'>MIT</strong></span>
         </div>
       </div>
