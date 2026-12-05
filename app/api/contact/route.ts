@@ -69,7 +69,7 @@ export async function POST(req: NextRequest) {
       {
         ok: false,
         code: 'unavailable',
-        error: 'Modulo contatti non configurato. Scrivi a admin@nottra.is-a.dev oppure su WhatsApp +39 331 205 3485',
+        error: 'Modulo contatti non configurato. Riprova più tardi.',
       },
       { status: 503, headers: { 'Cache-Control': 'no-store' } }
     )
@@ -101,7 +101,7 @@ export async function POST(req: NextRequest) {
       {
         ok: false,
         code: 'server',
-        error: 'Invio non riuscito. Riprova o scrivi a admin@nottra.is-a.dev oppure su WhatsApp +39 331 205 3485',
+        error: 'Invio non riuscito. Riprova più tardi.',
       },
       { status: 500, headers: { 'Cache-Control': 'no-store' } }
     )
