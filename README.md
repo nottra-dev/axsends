@@ -1,20 +1,19 @@
-# 🛒 axsends — Costruito da Nottra
+# 🛒 AXSends
 
-Piattaforma avanzata e autonoma di automazione dropshipping + affiliate marketing — **ideata, progettata e costruita interamente da Nottra**.
+Piattaforma avanzata e autonoma di automazione dropshipping + affiliate marketing — **open source e self-hosted**.
 Alternativa moderna, self-hosted e completa a strumenti come AutoDS: include ricerca prodotti reali, radar automatico dei vincenti, generazione di video ads con intelligenza artificiale, web studio per landing page da 10.000€ e pubblicazione automatica su TikTok, Instagram, Facebook e YouTube.
 
 Tecnologie: **Next.js 14 (App Router) + TypeScript + Tailwind CSS + Supabase**, interfaccia ultra-moderna in dark mode con glassmorphism.
 
-> ⚡ **Sviluppato da Nottra.**
+> ⚡ **Open source e self-hosted.**
 > Usa servizi reali (CJ Dropshipping, Groq/OpenRouter/Gemini, Supabase). Senza chiavi l'interfaccia parte con le sezioni vuote (nessun dato inventato) e le API di generazione rispondono `503` indicando la variabile da impostare.
 
 ---
 
-## 👨‍💻 Creatore & Architetto del Software
-- **Sviluppatore**: **Nottra**
-- **Ruolo**: Fullstack & AI Systems Architect
-- **Software**: axsends (Dropshipping Automation OS)
-- **Repository**: [axsends](https://github.com/nottra-dev/axsends.git)
+## Progetto
+- **Software**: AXSends (Dropshipping Automation OS)
+- **Repository**: [nottra-dev/axsends](https://github.com/nottra-dev/axsends)
+- **Licenza**: MIT
 
 ---
 
@@ -29,7 +28,7 @@ Tecnologie: **Next.js 14 (App Router) + TypeScript + Tailwind CSS + Supabase**, 
 
 ### Il problema che risolve
 
-axsends (Nottra Dropshipping System) nasce per ridurre la frammentazione e il lavoro ripetitivo nel dropshipping e nell'affiliate marketing. Riunisce in un solo ambiente strumenti che spesso vengono gestiti separatamente:
+AXSends nasce per ridurre la frammentazione e il lavoro ripetitivo nel dropshipping e nell'affiliate marketing. Riunisce in un solo ambiente strumenti che spesso vengono gestiti separatamente:
 
 - ricerca e valutazione dei prodotti, per evitare di analizzare manualmente tanti cataloghi e opportunità;
 - monitoraggio di prezzi e disponibilità, per individuare cambiamenti e ridurre il rischio di promuovere prodotti non disponibili o non convenienti;
@@ -40,7 +39,7 @@ axsends (Nottra Dropshipping System) nasce per ridurre la frammentazione e il la
 
 ### Costi e chiavi API
 
-**axsends non richiede un abbonamento per utilizzare il software.** L'applicazione può essere avviata senza chiavi API; per attivare le funzioni collegate a servizi esterni (AI, database, cataloghi, immagini o social) occorrono le relative credenziali. Sono supportati più provider e alcuni offrono piani gratuiti, soggetti ai rispettivi limiti e condizioni. Eventuali costi dipendono dai servizi esterni scelti e dal loro utilizzo: non sono inclusi né garantiti dal progetto.
+**AXSends non richiede un abbonamento per utilizzare il software.** L'applicazione può essere avviata senza chiavi API; per attivare le funzioni collegate a servizi esterni (AI, database, cataloghi, immagini o social) occorrono le relative credenziali. Sono supportati più provider e alcuni offrono piani gratuiti, soggetti ai rispettivi limiti e condizioni. Eventuali costi dipendono dai servizi esterni scelti e dal loro utilizzo: non sono inclusi né garantiti dal progetto.
 
 ---
 
@@ -74,13 +73,13 @@ axsends (Nottra Dropshipping System) nasce per ridurre la frammentazione e il la
 
 ## 🎬 Launch Kit
 
-[![Poster ufficiale axsends](assets/launch/poster.png)](assets/launch/video/axsends-launch-16x9.mp4)
+[![Poster ufficiale AXSends](assets/launch/poster.png)](assets/launch/video/axsends-launch-16x9.mp4)
 
 Film di lancio, teaser verticale, otto schermate reali, poster e press kit completo. La pagina pubblica è **`/launch`**.
 
 **Live:** [App completa su Vercel](https://axsends.vercel.app) · [Launch Kit](https://axsends.vercel.app/launch) · [English presentation](https://axsends.vercel.app/en) · [Mirror statico Cloudflare](https://site-03f75a10e2254b60a2b392f043f61d49.freebuff.page/launch)
 
-**Collaborazioni:** [admin@nottra.is-a.dev](mailto:admin@nottra.is-a.dev?subject=Collaborazione%20istituzionale%20%E2%80%94%20axsends) · **WhatsApp Business:** [+39 331 205 3485](https://wa.me/393312053485)
+**Collaborazioni:** [Modulo contatti](https://nottra.is-a.dev/#contact)
 
 **Modulo contatti:** attivo sulla landing italiana e su `/en`. Le richieste vengono validate, limitate a 5 invii al minuto e salvate in **Supabase > Table Editor > `settings`**, con chiave `contact_request:<uuid>`. Non serve creare una nuova tabella.
 
@@ -90,7 +89,7 @@ Film di lancio, teaser verticale, otto schermate reali, poster e press kit compl
 SENDGRID_API_KEY=...
 CONTACT_NOTIFY_TO=admin@nottra.is-a.dev
 CONTACT_NOTIFY_FROM=admin@nottra.is-a.dev
-CONTACT_NOTIFY_FROM_NAME=axsends
+CONTACT_NOTIFY_FROM_NAME=AXSends
 ```
 
 Dopo il redeploy, ogni richiesta invia una notifica con il Reply-To del visitatore. Se la chiave manca o la notifica fallisce, la richiesta resta comunque salvata su Supabase e il form non perde il contatto.
@@ -105,7 +104,7 @@ Dopo il redeploy, ogni richiesta invia una notifica con il Reply-To del visitato
 | Kit pubblicazione teaser | Markdown | [TikTok e Reels, pronto al caricamento](assets/launch/teaser-publish-kit.md) |
 | Press kit | ZIP · 26,7 MB | [Scarica tutto](assets/launch/axsends-launch-kit.zip) |
 
-Tutti gli asset hanno il watermark **axsends · Nottra**. Musica originale, nessun sample di terzi.
+Tutti gli asset hanno il watermark **AXSends**. Musica originale, nessun sample di terzi.
 
 ---
 
@@ -225,7 +224,7 @@ I modelli predefiniti sono allineati ai cataloghi attuali — GPT-OSS 120B per G
 
 ## 💎 Crediti e Licenza
 
-Software ideato, sviluppato e manutenuto da **Nottra**.
+Software open source, sviluppato e manutenuto da **Nottra**.
 
 Rilasciato con licenza **MIT** — vedi il file [LICENSE](./LICENSE).
 
