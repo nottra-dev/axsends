@@ -42,14 +42,14 @@ export default function ContactForm() {
 
       if (!res.ok) {
         let message =
-          'Invio non riuscito. Riprova o scrivi a admin@nottra.is-a.dev oppure su WhatsApp +39 331 205 3485'
+          'Invio non riuscito. Riprova più tardi.'
         if (res.status === 400) {
           message = 'Controlla i campi: nome, email, messaggio e consenso sono obbligatori.'
         } else if (res.status === 429) {
           message = 'Hai inviato troppe richieste. Attendi un minuto e riprova.'
         } else if (res.status === 503) {
           message =
-            'Il modulo non è disponibile in questo momento. Scrivi a admin@nottra.is-a.dev oppure su WhatsApp +39 331 205 3485'
+            'Il modulo non è disponibile in questo momento. Riprova più tardi.'
         }
         setError(message)
         setStatus('error')
@@ -60,7 +60,7 @@ export default function ContactForm() {
       setStatus('success')
     } catch {
       setError(
-        'Errore di rete. Controlla la connessione o scrivi a admin@nottra.is-a.dev oppure su WhatsApp +39 331 205 3485'
+        'Errore di rete. Controlla la connessione e riprova.'
       )
       setStatus('error')
     }
