@@ -71,14 +71,6 @@ AXSends nasce per ridurre la frammentazione e il lavoro ripetitivo nel dropshipp
 
 ---
 
-## 🎬 Launch Kit
-
-[![Poster ufficiale AXSends](assets/launch/poster.png)](assets/launch/video/axsends-launch-16x9.mp4)
-
-Film di lancio, teaser verticale, otto schermate reali, poster e press kit completo. La pagina pubblica è **`/launch`**.
-
-**Live:** [App completa su Vercel](https://axsends.vercel.app) · [Launch Kit](https://axsends.vercel.app/launch) · [English presentation](https://axsends.vercel.app/en) · [Mirror statico Cloudflare](https://site-03f75a10e2254b60a2b392f043f61d49.freebuff.page/launch)
-
 **Collaborazioni:** [Modulo contatti](https://nottra.is-a.dev/#contact)
 
 **Modulo contatti:** attivo sulla landing italiana e su `/en`. Le richieste vengono validate, limitate a 5 invii al minuto e salvate in **Supabase > Table Editor > `settings`**, con chiave `contact_request:<uuid>`. Non serve creare una nuova tabella.
@@ -94,18 +86,6 @@ CONTACT_NOTIFY_FROM_NAME=AXSends
 
 Dopo il redeploy, ogni richiesta invia una notifica con il Reply-To del visitatore. Se la chiave manca o la notifica fallisce, la richiesta resta comunque salvata su Supabase e il form non perde il contatto.
 
-| Asset | Formato | File |
-|---|---|---|
-| Launch film | MP4 · 1920×1080 · 44 s | [Guarda / scarica](assets/launch/video/axsends-launch-16x9.mp4) |
-| Teaser social | MP4 · 1080×1920 · 18 s | [Scarica](assets/launch/video/axsends-teaser-9x16.mp4) |
-| Poster verticale | PNG · 1080×1920 | [Apri](assets/launch/teaser-vertical-poster.png) |
-| Screenshot | PNG · 1920×1080 · 8 file | [Contact sheet](assets/launch/contact-sheet.png) · [Gallery](assets/launch/gallery.html) |
-| Copy social | Markdown | [Hook, caption e piano 7 giorni](assets/launch/social-copy.md) |
-| Kit pubblicazione teaser | Markdown | [TikTok e Reels, pronto al caricamento](assets/launch/teaser-publish-kit.md) |
-| Press kit | ZIP · 26,7 MB | [Scarica tutto](assets/launch/axsends-launch-kit.zip) |
-
-Tutti gli asset hanno il watermark **AXSends**. Musica originale, nessun sample di terzi.
-
 ---
 
 ## 🚀 Avvio Rapido
@@ -120,7 +100,7 @@ cp .env.example .env.local   # Windows: copy .env.example .env.local
 npm run dev
 ```
 
-Apri `http://localhost:3000` per la landing pubblica, `http://localhost:3000/launch` per il launch kit (film, teaser 9:16, screenshot e download), `http://localhost:3000/app` per la dashboard.
+Apri `http://localhost:3000` per la landing pubblica, `http://localhost:3000/app` per la dashboard.
 
 Se Supabase è configurato l'accesso è obbligatorio: crea il tuo utente in **Supabase > Authentication > Users** e accedi da `/login`.
 

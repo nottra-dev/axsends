@@ -19,9 +19,9 @@ export const metadata: Metadata = {
     description: 'Prodotti reali, AI, ads, landing e automazioni in un’unica piattaforma self-hosted.',
     images: [
       {
-        url: '/launch/kit/screens/01-landing.png',
-        width: 1920,
-        height: 1080,
+        url: '/og.png',
+        width: 1200,
+        height: 630,
         alt: 'AXSends — dashboard e landing',
       },
     ],
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AXSends — Dropshipping Automation',
     description: 'Prodotti reali, AI, ads, landing e automazioni in un’unica piattaforma self-hosted.',
-    images: ['/launch/kit/screens/01-landing.png'],
+    images: ['/og.png'],
   },
 }
 

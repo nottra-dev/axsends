@@ -177,12 +177,6 @@ export default function HomePage() {
           >
             Accedi
           </Link>
-          <Link
-            href='/launch'
-            className='inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-5 py-3 text-sm font-medium text-white/80 transition hover:bg-white/5'
-          >
-            Launch kit <Sparkles size={16} />
-          </Link>
         </div>
         <p className='mt-3 text-xs text-white/35'>
           Con Supabase configurato l’accesso è obbligatorio. Senza chiavi si apre senza database, senza
