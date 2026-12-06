@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'it_IT',
     url: '/',
-    siteName: 'AXSends',
+    siteName: 'Nottra',
     title: 'AXSends — Dropshipping Automation',
     description: 'Prodotti reali, AI, ads, landing e automazioni in un’unica piattaforma self-hosted.',
     images: [

@@ -353,3 +353,7 @@ La pagina **Diagnostica** (`/app/settings`) fa un controllo reale, non simulato,
 ## 🤖 Autopilot
 
 L Autopilot esegue in sequenza e mostra lo stato di ogni passaggio: ricerca CJ, punteggio e margini, salvataggio catalogo, pacchetto ad con sottotitoli, coda di pubblicazione, landing page. Se un passaggio fallisce lo dice con il motivo esatto (credenziali mancanti, tabella assente, AI non raggiungibile) invece di inventare contenuti.
+
+---
+
+Built by [Nottra](https://nottra.netlify.app) — self-hosted web apps and small AI tools, open source.
