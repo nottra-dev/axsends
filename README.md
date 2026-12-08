@@ -356,4 +356,4 @@ L Autopilot esegue in sequenza e mostra lo stato di ogni passaggio: ricerca CJ, 
 
 ---
 
-Built by [Nottra](https://nottra.netlify.app) — self-hosted web apps and small AI tools, open source.
+Built by [Nottra](https://nottra-portfolio.vercel.app) — self-hosted web apps and small AI tools, open source.
