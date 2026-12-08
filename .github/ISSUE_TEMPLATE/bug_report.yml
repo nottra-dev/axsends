@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in AXSends does not work as the documentation says.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do not paste API keys, tokens or customer data.
+        For security problems use a private report, not this form.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: The actual behaviour, with the error text if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run npm run dev
+        2. Open /dashboard
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Operating system, Node version and browser.
+      placeholder: Windows 11, Node 20.11, Chrome 131
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Terminal or browser console output, with secrets removed.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: I ran `npm ci` and `npm run check` on a clean install.
+          required: true
+        - label: I removed keys, tokens and personal data from this report.
+          required: true

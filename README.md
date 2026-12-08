@@ -202,6 +202,72 @@ I modelli predefiniti sono allineati ai cataloghi attuali — GPT-OSS 120B per G
 
 ---
 
+## 🖼️ Il progetto
+
+![AXSends — the dropshipping operating system you host yourself](public/og.png)
+
+L'immagine è la stessa che il sito serve come anteprima social (`public/og.png`,
+1200×630). La landing pubblica è su <https://axsends.vercel.app>.
+
+---
+
+## 🗂️ Struttura del progetto
+
+```text
+app/
+├── page.tsx              # landing pubblica
+├── login/                # accesso Supabase
+├── app/                  # dashboard (ricerca, catalogo, ads, ordini, sito, ...)
+└── api/                  # route handler: una cartella per endpoint
+components/               # UI riusabile (Sidebar, StatCard, ContactForm, ...)
+lib/                      # ai, cj, supabase*, tts, adRender, hf, social, validations
+tests/                    # node:test su sottotitoli e TTS
+docs/                     # architettura e deploy
+proxy.ts                  # protezione di pagine e API
+tailwind.config.js        # design system (dark, glassmorphism)
+vercel.json               # cron giornaliero e durata delle funzioni
+supabase-schema.sql       # schema + Row Level Security da eseguire in Supabase
+.env.example              # tutte le variabili, con il commento di ognuna
+```
+
+---
+
+## 🧰 Script disponibili
+
+| Comando | Cosa fa |
+|---|---|
+| `npm run dev` | Sviluppo su <http://localhost:3000> |
+| `npm run build` | Build di produzione (Next.js) |
+| `npm run start` | Serve la build |
+| `npm run check` | **Gate**: TypeScript (`tsconfig.checks.json`) + test dei sottotitoli |
+| `npm run check:subtitles` | Solo controllo tipi e test SRT/VTT |
+| `npm test` | Alias di `npm run check` |
+
+---
+
+## 🔐 Privacy e dati
+
+- I dati (catalogo, ordini, fornitori, coda ads) stanno nel **tuo** progetto
+  Supabase, con Row Level Security: ogni utente vede solo le proprie righe.
+- Le chiavi private restano nel server: nel browser finiscono solo
+  `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+- Il modulo contatti salva la richiesta in Supabase (`settings`) e invia una
+  notifica solo se SendGrid è configurato; altrimenti la richiesta resta salvata
+  e non si perde.
+- Non ci sono telemetrie del progetto verso servizi di terze parti: le uniche
+  chiamate esterne sono quelle ai provider che configuri.
+
+---
+
+## 🤝 Contribuire
+
+Leggi [`CONTRIBUTING.md`](CONTRIBUTING.md): setup, comandi di verifica, stile e
+regole per le pull request. Per un problema apri una issue; per una
+vulnerabilità scrivi a `admin@nottra.is-a.dev` invece di aprire una issue
+pubblica.
+
+---
+
 ## 💎 Crediti e Licenza
 
 Software open source, sviluppato e manutenuto da **Nottra**.
