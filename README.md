@@ -3,6 +3,10 @@
 Piattaforma avanzata e autonoma di automazione dropshipping + affiliate marketing — **open source e self-hosted**.
 Alternativa moderna, self-hosted e completa a strumenti come AutoDS: include ricerca prodotti reali, radar automatico dei vincenti, generazione di video ads con intelligenza artificiale, web studio per landing page da 10.000€ e pubblicazione automatica su TikTok, Instagram, Facebook e YouTube.
 
+[![License: MIT](https://img.shields.io/github/license/nottra-dev/axsends?color=0969da)](./LICENSE)
+[![Sito live](https://img.shields.io/badge/sito-live-22c55e?style=flat-square&logo=vercel&logoColor=white)](https://axsends-nottra.vercel.app)
+[![Next.js 14](https://img.shields.io/badge/Next.js-14-000?logo=next.js&logoColor=fff)](https://nextjs.org)
+
 Tecnologie: **Next.js 14 (App Router) + TypeScript + Tailwind CSS + Supabase**, interfaccia ultra-moderna in dark mode con glassmorphism.
 
 > ⚡ **Open source e self-hosted.**
@@ -108,7 +112,7 @@ Se Supabase è configurato l'accesso è obbligatorio: crea il tuo utente in **Su
 
 ## ☁️ Deploy
 
-Produzione: **[axsends.vercel.app](https://axsends.vercel.app)**. Il progetto Vercel è collegato al branch `main` per il deploy automatico: ogni push su GitHub avvia una nuova build. Il piano Hobby consente un solo cron al giorno, configurato alle 03:00 in `vercel.json`.
+Produzione: **[axsends-nottra.vercel.app](https://axsends-nottra.vercel.app)**. Il progetto Vercel è collegato al branch `main` per il deploy automatico: ogni push su GitHub avvia una nuova build. Il piano Hobby consente un solo cron al giorno, configurato alle 03:00 in `vercel.json`.
 
 Per un deploy manuale dalla root del progetto: `npx vercel --prod`.
 
@@ -207,7 +211,7 @@ I modelli predefiniti sono allineati ai cataloghi attuali — GPT-OSS 120B per G
 ![AXSends — the dropshipping operating system you host yourself](public/og.png)
 
 L'immagine è la stessa che il sito serve come anteprima social (`public/og.png`,
-1200×630). La landing pubblica è su <https://axsends.vercel.app>.
+1200×630). La landing pubblica è su <https://axsends-nottra.vercel.app>.
 
 ---
 
